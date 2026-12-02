@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-24T18:53:47+00:00",
+  "generated_at": "2026-12-02T04:26:54+00:00",
   "source": "Element 84 Earth Search Sentinel-2 C1 L2A",
   "source_url": "https://earth-search.aws.element84.com/v1",
   "method": "Cloud-screened 400 m sample around each representative map coordinate compared with summer; NOT verified autumn leaf color or region-wide vegetation",
@@ -21,22 +21,22 @@
         "lon": -8.390222
       },
       "metrics": {
-        "sampled_pixels": 236,
+        "sampled_pixels": 99,
         "sampling_resolution_m": 20,
-        "baseline_ndvi": 0.836,
-        "latest_ndvi": 0.826,
-        "ndvi_difference": -0.01,
-        "baseline_red_green_ratio": 0.739,
-        "latest_red_green_ratio": 0.777,
-        "red_green_ratio_difference": 0.038
+        "baseline_ndvi": 0.828,
+        "latest_ndvi": 0.637,
+        "ndvi_difference": -0.191,
+        "baseline_red_green_ratio": 0.765,
+        "latest_red_green_ratio": 0.781,
+        "red_green_ratio_difference": 0.016
       },
-      "latest_date": "2026-11-19",
+      "latest_date": "2026-11-29",
       "baseline_date": "2026-08-29",
-      "latest_scene": "S2A_T29TNF_20261119T113413_L2A",
+      "latest_scene": "S2B_T29TNF_20261129T112959_L2A",
       "baseline_scene": "S2C_T29TNF_20260829T113659_L2A",
-      "latest_tile_cloud_cover_pct": 28.669548,
+      "latest_tile_cloud_cover_pct": 68.397027,
       "baseline_tile_cloud_cover_pct": 18.672182,
-      "latest_local_vegetation_pixels": 239,
+      "latest_local_vegetation_pixels": 92,
       "baseline_local_vegetation_pixels": 236,
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     },
@@ -53,22 +53,22 @@
         "lon": -7.511206
       },
       "metrics": {
-        "sampled_pixels": 218,
+        "sampled_pixels": 75,
         "sampling_resolution_m": 20,
-        "baseline_ndvi": 0.857,
-        "latest_ndvi": 0.641,
-        "ndvi_difference": -0.217,
-        "baseline_red_green_ratio": 0.68,
-        "latest_red_green_ratio": 1.097,
-        "red_green_ratio_difference": 0.416
+        "baseline_ndvi": 0.669,
+        "latest_ndvi": 0.68,
+        "ndvi_difference": 0.01,
+        "baseline_red_green_ratio": 0.896,
+        "latest_red_green_ratio": 0.816,
+        "red_green_ratio_difference": -0.08
       },
-      "latest_date": "2026-11-19",
+      "latest_date": "2026-11-26",
       "baseline_date": "2026-08-31",
-      "latest_scene": "S2B_T29TPE_20261119T112954_L2A",
+      "latest_scene": "S2A_T29TPE_20261126T112401_L2A",
       "baseline_scene": "S2B_T29TPE_20260831T112515_L2A",
-      "latest_tile_cloud_cover_pct": 27.487114,
+      "latest_tile_cloud_cover_pct": 24.15133,
       "baseline_tile_cloud_cover_pct": 6.305663,
-      "latest_local_vegetation_pixels": 142,
+      "latest_local_vegetation_pixels": 70,
       "baseline_local_vegetation_pixels": 248,
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     },
@@ -88,19 +88,19 @@
         "sampled_pixels": 45,
         "sampling_resolution_m": 20,
         "baseline_ndvi": 0.664,
-        "latest_ndvi": 0.683,
-        "ndvi_difference": 0.019,
+        "latest_ndvi": 0.702,
+        "ndvi_difference": 0.038,
         "baseline_red_green_ratio": 0.894,
-        "latest_red_green_ratio": 1.08,
-        "red_green_ratio_difference": 0.186
+        "latest_red_green_ratio": 1.111,
+        "red_green_ratio_difference": 0.217
       },
-      "latest_date": "2026-11-04",
+      "latest_date": "2026-11-29",
       "baseline_date": "2026-08-31",
-      "latest_scene": "S2C_T29TNG_20261104T112644_L2A",
+      "latest_scene": "S2A_T29TNG_20261129T113855_L2A",
       "baseline_scene": "S2A_T29TNG_20260831T113332_L2A",
-      "latest_tile_cloud_cover_pct": 0.034829,
+      "latest_tile_cloud_cover_pct": 19.196284,
       "baseline_tile_cloud_cover_pct": 22.491093,
-      "latest_local_vegetation_pixels": 248,
+      "latest_local_vegetation_pixels": 210,
       "baseline_local_vegetation_pixels": 45,
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     },
@@ -280,19 +280,19 @@
         "sampled_pixels": 123,
         "sampling_resolution_m": 20,
         "baseline_ndvi": 0.49,
-        "latest_ndvi": 0.635,
-        "ndvi_difference": 0.145,
+        "latest_ndvi": 0.59,
+        "ndvi_difference": 0.1,
         "baseline_red_green_ratio": 1.295,
-        "latest_red_green_ratio": 1.034,
-        "red_green_ratio_difference": -0.261
+        "latest_red_green_ratio": 1.12,
+        "red_green_ratio_difference": -0.175
       },
-      "latest_date": "2026-11-06",
+      "latest_date": "2026-11-29",
       "baseline_date": "2026-08-21",
-      "latest_scene": "S2A_T29TPG_20261106T112158_L2A",
+      "latest_scene": "S2B_T29TPG_20261129T112333_L2A",
       "baseline_scene": "S2B_T29TPG_20260821T112228_L2A",
-      "latest_tile_cloud_cover_pct": 20.937292,
+      "latest_tile_cloud_cover_pct": 30.808458,
       "baseline_tile_cloud_cover_pct": 6.139976,
-      "latest_local_vegetation_pixels": 195,
+      "latest_local_vegetation_pixels": 173,
       "baseline_local_vegetation_pixels": 123,
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     },
@@ -309,22 +309,22 @@
         "lon": -8.628
       },
       "metrics": {
-        "sampled_pixels": 198,
+        "sampled_pixels": 189,
         "sampling_resolution_m": 20,
-        "baseline_ndvi": 0.624,
-        "latest_ndvi": 0.726,
-        "ndvi_difference": 0.102,
-        "baseline_red_green_ratio": 0.943,
-        "latest_red_green_ratio": 0.843,
-        "red_green_ratio_difference": -0.099
+        "baseline_ndvi": 0.634,
+        "latest_ndvi": 0.774,
+        "ndvi_difference": 0.14,
+        "baseline_red_green_ratio": 0.941,
+        "latest_red_green_ratio": 0.766,
+        "red_green_ratio_difference": -0.175
       },
-      "latest_date": "2026-11-04",
+      "latest_date": "2026-11-29",
       "baseline_date": "2026-08-31",
-      "latest_scene": "S2C_T29TNG_20261104T112644_L2A",
+      "latest_scene": "S2A_T29TNG_20261129T113855_L2A",
       "baseline_scene": "S2A_T29TNG_20260831T113332_L2A",
-      "latest_tile_cloud_cover_pct": 0.034829,
+      "latest_tile_cloud_cover_pct": 19.196284,
       "baseline_tile_cloud_cover_pct": 22.491093,
-      "latest_local_vegetation_pixels": 204,
+      "latest_local_vegetation_pixels": 190,
       "baseline_local_vegetation_pixels": 198,
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     },
@@ -341,22 +341,22 @@
         "lon": -8.375
       },
       "metrics": {
-        "sampled_pixels": 226,
+        "sampled_pixels": 197,
         "sampling_resolution_m": 20,
-        "baseline_ndvi": 0.766,
-        "latest_ndvi": 0.815,
-        "ndvi_difference": 0.049,
-        "baseline_red_green_ratio": 0.798,
-        "latest_red_green_ratio": 0.762,
-        "red_green_ratio_difference": -0.035
+        "baseline_ndvi": 0.765,
+        "latest_ndvi": 0.843,
+        "ndvi_difference": 0.077,
+        "baseline_red_green_ratio": 0.803,
+        "latest_red_green_ratio": 0.79,
+        "red_green_ratio_difference": -0.013
       },
-      "latest_date": "2026-11-04",
+      "latest_date": "2026-11-29",
       "baseline_date": "2026-08-31",
-      "latest_scene": "S2C_T29TNG_20261104T112644_L2A",
+      "latest_scene": "S2A_T29TNG_20261129T113855_L2A",
       "baseline_scene": "S2A_T29TNG_20260831T113332_L2A",
-      "latest_tile_cloud_cover_pct": 0.034829,
+      "latest_tile_cloud_cover_pct": 19.196284,
       "baseline_tile_cloud_cover_pct": 22.491093,
-      "latest_local_vegetation_pixels": 238,
+      "latest_local_vegetation_pixels": 192,
       "baseline_local_vegetation_pixels": 226,
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     },
@@ -425,7 +425,7 @@
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     },
     "freita": {
-      "status": "experimental",
+      "status": "unavailable",
       "validated": false,
       "stage": null,
       "model": "sentinel2_summer_comparison_experimental_v1",
@@ -436,28 +436,14 @@
         "lat": 40.86,
         "lon": -8.279
       },
-      "metrics": {
-        "sampled_pixels": 102,
-        "sampling_resolution_m": 20,
-        "baseline_ndvi": 0.631,
-        "latest_ndvi": 0.667,
-        "ndvi_difference": 0.036,
-        "baseline_red_green_ratio": 0.992,
-        "latest_red_green_ratio": 1.122,
-        "red_green_ratio_difference": 0.13
-      },
-      "latest_date": "2026-11-04",
-      "baseline_date": "2026-08-29",
-      "latest_scene": "S2C_T29TNF_20261104T112644_L2A",
-      "baseline_scene": "S2C_T29TNF_20260829T113659_L2A",
-      "latest_tile_cloud_cover_pct": 0.006287,
-      "baseline_tile_cloud_cover_pct": 18.672182,
-      "latest_local_vegetation_pixels": 100,
-      "baseline_local_vegetation_pixels": 154,
-      "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
+      "reason": "Insufficient cloud-free forest pixels in sampled scenes",
+      "available_scene_count": {
+        "recent": 30,
+        "baseline": 28
+      }
     },
     "caramulo": {
-      "status": "experimental",
+      "status": "unavailable",
       "validated": false,
       "stage": null,
       "model": "sentinel2_summer_comparison_experimental_v1",
@@ -468,25 +454,11 @@
         "lat": 40.571,
         "lon": -8.166
       },
-      "metrics": {
-        "sampled_pixels": 171,
-        "sampling_resolution_m": 20,
-        "baseline_ndvi": 0.597,
-        "latest_ndvi": 0.66,
-        "ndvi_difference": 0.063,
-        "baseline_red_green_ratio": 0.955,
-        "latest_red_green_ratio": 1.009,
-        "red_green_ratio_difference": 0.054
-      },
-      "latest_date": "2026-11-04",
-      "baseline_date": "2026-08-31",
-      "latest_scene": "S2C_T29TNE_20261104T112644_L2A",
-      "baseline_scene": "S2B_T29TNE_20260831T112515_L2A",
-      "latest_tile_cloud_cover_pct": 0.004363,
-      "baseline_tile_cloud_cover_pct": 26.689228,
-      "latest_local_vegetation_pixels": 191,
-      "baseline_local_vegetation_pixels": 171,
-      "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
+      "reason": "Insufficient cloud-free forest pixels in sampled scenes",
+      "available_scene_count": {
+        "recent": 27,
+        "baseline": 28
+      }
     },
     "choupal": {
       "status": "experimental",
@@ -597,22 +569,22 @@
         "lon": -9.419
       },
       "metrics": {
-        "sampled_pixels": 247,
+        "sampled_pixels": 131,
         "sampling_resolution_m": 20,
-        "baseline_ndvi": 0.819,
-        "latest_ndvi": 0.849,
-        "ndvi_difference": 0.03,
+        "baseline_ndvi": 0.826,
+        "latest_ndvi": 0.621,
+        "ndvi_difference": -0.205,
         "baseline_red_green_ratio": 0.681,
-        "latest_red_green_ratio": 0.664,
-        "red_green_ratio_difference": -0.017
+        "latest_red_green_ratio": 0.801,
+        "red_green_ratio_difference": 0.121
       },
-      "latest_date": "2026-11-19",
+      "latest_date": "2026-11-26",
       "baseline_date": "2026-08-31",
-      "latest_scene": "S2A_T29SMC_20261119T113413_L2A",
+      "latest_scene": "S2A_T29SMD_20261126T112401_L2A",
       "baseline_scene": "S2A_T29SMC_20260831T113332_L2A",
-      "latest_tile_cloud_cover_pct": 7.726638,
+      "latest_tile_cloud_cover_pct": 17.668194,
       "baseline_tile_cloud_cover_pct": 0.739425,
-      "latest_local_vegetation_pixels": 246,
+      "latest_local_vegetation_pixels": 102,
       "baseline_local_vegetation_pixels": 247,
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     }
