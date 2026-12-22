@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:56:48+00:00",
+  "generated_at": "2026-12-22T14:59:08+00:00",
   "source": "Element 84 Earth Search Sentinel-2 C1 L2A",
   "source_url": "https://earth-search.aws.element84.com/v1",
   "method": "Cloud-screened 400 m sample around each representative map coordinate compared with summer; NOT verified autumn leaf color or region-wide vegetation",
@@ -21,22 +21,22 @@
         "lon": -8.390222
       },
       "metrics": {
-        "sampled_pixels": 196,
+        "sampled_pixels": 106,
         "sampling_resolution_m": 20,
-        "baseline_ndvi": 0.827,
-        "latest_ndvi": 0.826,
-        "ndvi_difference": -0.001,
-        "baseline_red_green_ratio": 0.767,
-        "latest_red_green_ratio": 0.994,
-        "red_green_ratio_difference": 0.227
+        "baseline_ndvi": 0.83,
+        "latest_ndvi": 0.58,
+        "ndvi_difference": -0.25,
+        "baseline_red_green_ratio": 0.769,
+        "latest_red_green_ratio": 0.926,
+        "red_green_ratio_difference": 0.157
       },
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-22",
       "baseline_date": "2026-08-29",
-      "latest_scene": "S2C_T29TNF_20261214T112456_L2A",
+      "latest_scene": "S2B_T29TNF_20261222T113412_L2A",
       "baseline_scene": "S2C_T29TNF_20260829T113659_L2A",
-      "latest_tile_cloud_cover_pct": 20.93225,
+      "latest_tile_cloud_cover_pct": 48.661095,
       "baseline_tile_cloud_cover_pct": 18.672182,
-      "latest_local_vegetation_pixels": 199,
+      "latest_local_vegetation_pixels": 108,
       "baseline_local_vegetation_pixels": 236,
       "reason": "Measured spectral vegetation differences; NOT a verified foliage-color stage."
     },
@@ -150,7 +150,7 @@
       },
       "reason": "Insufficient cloud-free forest pixels in sampled scenes",
       "available_scene_count": {
-        "recent": 14,
+        "recent": 12,
         "baseline": 15
       }
     },
@@ -360,7 +360,7 @@
       },
       "reason": "Insufficient cloud-free forest pixels in sampled scenes",
       "available_scene_count": {
-        "recent": 16,
+        "recent": 14,
         "baseline": 14
       }
     },
